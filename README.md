@@ -10,6 +10,7 @@
   <img alt="Tested on Linux" src="https://img.shields.io/badge/tested%20on-Linux-22c3c8?style=flat-square">
   <img alt="Drawn with PyMOL" src="https://img.shields.io/badge/drawn%20with-PyMOL-22c3c8?style=flat-square">
   <img alt="Status: released" src="https://img.shields.io/badge/status-released-2ea44f?style=flat-square">
+  <img alt="Views" src="https://hits.sh/github.com/Abdelazim-Abdelgawwad/easyFILM.svg?style=flat-square&label=views&color=1c86cc">
 </p>
 
 <p align="center">
