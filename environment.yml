@@ -1,0 +1,20 @@
+name: easyfilm
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - gemmi
+  - matplotlib-base
+  - mdanalysis
+  - networkx
+  - numpy
+  - pymol-open-source=3.1
+  - pyqt=5.15
+  - pillow
+  - scipy
+  - ffmpeg
+  - pytest
+  - pip
+  - pip:
+      - -e .
